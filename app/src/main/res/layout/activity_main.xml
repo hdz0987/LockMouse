@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center_horizontal"
+    android:background="#1a1a2e">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🎮 Mouse Lock"
+        android:textSize="28sp"
+        android:textColor="#e0e0ff"
+        android:textStyle="bold"
+        android:layout_marginTop="32dp"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Giữ chuột phải để xoay camera\nThả chuột phải để dừng"
+        android:textSize="14sp"
+        android:textColor="#9090bb"
+        android:gravity="center"
+        android:layout_marginBottom="40dp"/>
+
+    <!-- Độ nhạy -->
+    <TextView
+        android:id="@+id/tvSensitivity"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Độ nhạy: 1.5"
+        android:textColor="#c0c0ff"
+        android:textSize="16sp"
+        android:layout_marginBottom="8dp"/>
+
+    <SeekBar
+        android:id="@+id/seekSensitivity"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="40dp"/>
+
+    <Button
+        android:id="@+id/btnStart"
+        android:layout_width="200dp"
+        android:layout_height="52dp"
+        android:text="▶ Bật Mouse Lock"
+        android:backgroundTint="#5555ff"
+        android:textColor="#ffffff"
+        android:textSize="16sp"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/btnStop"
+        android:layout_width="200dp"
+        android:layout_height="52dp"
+        android:text="⏹ Tắt"
+        android:backgroundTint="#333366"
+        android:textColor="#aaaaff"
+        android:textSize="16sp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="⚠ Cần quyền Overlay + Root (Magisk)"
+        android:textSize="12sp"
+        android:textColor="#ff9955"
+        android:layout_marginTop="40dp"
+        android:gravity="center"/>
+
+</LinearLayout>

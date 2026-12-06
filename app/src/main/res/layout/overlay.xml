@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+
+    <!-- Nút nhỏ nổi trên góc màn hình: bấm để tắt service -->
+    <ImageButton
+        android:id="@+id/btnClose"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:src="@android:drawable/ic_delete"
+        android:background="#aa333366"
+        android:tint="#ffffff"
+        android:padding="6dp"
+        android:contentDescription="Tắt Mouse Lock"/>
+
+</FrameLayout>
